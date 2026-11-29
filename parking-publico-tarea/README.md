@@ -2,7 +2,7 @@
 
 PSP · Tema 6 · 2.º A DAM · 2026/2027 · Nombre y apellidos: _______________
 
-> Completa los apartados. Borra las líneas que empiezan por `>` antes de entregar.
+> Completa  los apartados. Borra las líneas que empiezan por `>` antes de entregar.
 > La guía «PSP_T6_Guia_Alumno_Parking_Publico» explica cada nivel: tenla abierta mientras trabajas.
 
 ## Estado de la tarea
